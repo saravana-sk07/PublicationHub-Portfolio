@@ -87,6 +87,10 @@ It also includes an administration interface that allows the publication team to
 
 Development completed for the current demonstration version. Payment integration is configured for Razorpay Test Mode.
 
+## System Architecture
+
+![PublicationHub Architecture](docs/publicationhub-architecture.png)
+
 ## Developer
 
 **Saravana Kumar V T**
