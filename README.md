@@ -10,20 +10,29 @@ It also includes an administration interface that allows the publication team to
 
 ## Application Screenshots
 
-### Homepage
-![PublicationHub Homepage](screenshots/homepage.png)
+### Customer Interface
 
-### Book Catalogue
-![Book Catalogue](screenshots/catalogue.png)
+| Homepage | Featured Sections |
+|---|---|
+| ![HomePage](screenshots/HomePage.png) | ![Featured Sections](screenshots/Featured%20Sections.png) |
 
-### Book Details
-![Book Details](screenshots/book-details.png)
+| Book Description | Sorting and Filter |
+|---|---|
+| ![Book Description](screenshots/Book%20Description.png) | ![Sorting and Filter](screenshots/Sorting%20and%20Filter.png) |
 
-### Shopping Cart
-![Shopping Cart](screenshots/shopping-cart.png)
+| Out of Stock | Shopping Cart |
+|---|---|
+| ![Out of Stock](screenshots/Out%20of%20Stock.png) | ![Cart](screenshots/Cart.png) |
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+### Checkout
+
+![Checkout](screenshots/Checkout.png)
+
+### Administration Interface
+
+| Admin Login | Admin Dashboard |
+|---|---|
+| ![Admin Login](screenshots/Admin%20Login.png) | ![Admin Dashboard](screenshots/Admin%20Dashboard.png) |
 
 ## Key Features
 
