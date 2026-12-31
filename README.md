@@ -8,6 +8,23 @@ PublicationHub provides a digital platform for customers to explore books, view 
 
 It also includes an administration interface that allows the publication team to manage books, inventory, customer enquiries, and orders.
 
+## Application Screenshots
+
+### Homepage
+![PublicationHub Homepage](screenshots/homepage.png)
+
+### Book Catalogue
+![Book Catalogue](screenshots/catalogue.png)
+
+### Book Details
+![Book Details](screenshots/book-details.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/shopping-cart.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
 ## Key Features
 
 ### Customer Interface
